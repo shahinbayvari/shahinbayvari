@@ -15,4 +15,4 @@ Before this I was a junior integration specialist at Copernicus Interchange Tech
 - An "AI front office" for a made-up Dutch estate agency, Makelaardij Voorbeeld: small automations that handle viewing requests, listings and customer emails
 
 ## 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/shahinbayvari)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahinbayvari)
